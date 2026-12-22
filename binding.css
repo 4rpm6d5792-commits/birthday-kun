@@ -1,0 +1,134 @@
+
+body[data-chapter="12"] #reader#reader:not(.album-view,.memory-view)::before,
+body[data-chapter="12"] #reader::after{content:none!important;display:none!important}
+body[data-chapter="12"] #reader#reader:not(.album-view,.memory-view){
+ width:min(92vw,618px)!important;inset:clamp(46px,6vh,80px) auto clamp(61px,8.4vh,112px) 54%!important;
+ height:auto!important;max-height:none!important;transform:translateX(-50%)!important;
+ transition:opacity .3s,visibility .3s!important;background:none!important;pointer-events:none!important;
+ border:0!important;box-shadow:none!important;overflow:visible!important
+}
+body[data-chapter="12"] #reader#reader.open{opacity:1!important;pointer-events:auto!important}
+body[data-chapter="12"] #reader #leaf#leaf,
+body[data-chapter="12"] #reader #chapters,
+body[data-chapter="12"] #reader #chapters #p12{
+ background:none!important;box-shadow:none!important;backdrop-filter:none!important;mask-image:none!important;
+ color:#4f2717!important;border:0!important;padding:0!important;border-radius:0!important
+}
+body[data-chapter="12"] #reader #chapters #p12{
+ scrollbar-width:thin;scrollbar-color:#f2d6ac55 transparent;overflow:auto!important;overflow-x:hidden!important
+}
+body[data-chapter="12"] #reader #fold#fold{
+ background:none!important;box-shadow:none!important;color:#fff0d1!important;text-shadow:0 1px 6px #100600!important;
+ right:0!important;top:0!important
+}
+body[data-chapter="12"] #reader #p12 .p12-inner{
+ min-height:100%!important;height:auto!important;display:flex!important;align-items:center!important;
+ flex-direction:column!important;justify-content:center!important;padding:12px 38px 4px!important;gap:8px!important;
+ transform-origin:center 39%;opacity:clamp(0,calc(var(--unfold,0) * 2.04),1)!important;
+ transform:perspective(1150px) translate(calc((1 - var(--unfold,0)) * 5%),calc((1 - var(--unfold,0)) * 6%)) rotateX(calc(21deg - var(--unfold,0) * 21deg)) rotateZ(calc(-5deg + var(--unfold,0) * 4.38deg)) scale(calc(.643 + var(--unfold,0) * .357),calc(.321 + var(--unfold,0) * .679))!important
+}
+#reader #p12 #p12EnvelopeWrap::before,#reader #p12 #p12EnvelopeWrap::after,#reader #p12 .p12-inner::before,#reader #p12 .p12-inner::after{display:none!important}
+#reader #chapters #p12 .p12-eyebrow,#reader #p12 #p12Envelope,.r7-p12-corners{display:none!important}
+#reader #p12 #p12EnvelopeWrap{
+ flex:none!important;display:block!important;width:min(100%,490px)!important;min-height:0!important;
+ height:auto!important;margin:0 auto!important;max-width:none!important;padding:0!important;transform:none!important;
+ filter:drop-shadow(2px 8px 12px #0e050345)
+}
+#reader #chapters #p12 #p12Bcard{
+ display:flex!important;flex-direction:column!important;position:relative!important;inset:auto!important;
+ min-height:0!important;max-height:none!important;height:auto!important;width:100%!important;max-width:none!important;
+ opacity:1!important;visibility:visible!important;transform:none!important;transition:none!important;animation:none!important;
+ gap:clamp(10px,1.62vh,19px)!important;overflow:visible!important;padding:clamp(26px,4.1vh,44px) clamp(23px,3vw,42px)!important;
+ color:#482814!important;border-radius:2px!important;
+ background:radial-gradient(ellipse at 10% 36%,#fff6dc90,transparent 61%),linear-gradient(116deg,#f1d6b1cc,#f8e5cbd9 42%,#e9c7a5b8),#f4dfbd!important;
+ border:1px solid #f8dbb2!important;box-shadow:inset 0 0 0 8px #fff1d135,inset 0 0 0 9px #94653c42,inset 0 0 18px #9a4f1715,0 20px 43px #1406056e!important
+}
+#reader #p12 #p12Bcard::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+ background:url(media/nocturne/card.webp) 50% 45% / 146% 173%;mix-blend-mode:multiply;opacity:.126}
+#reader #chapters #p12 #p12Bcard>*{position:relative!important;margin:0!important;flex:none!important}
+#reader #chapters #p12 .p12-bcard-top{font:11px/1.35 Georgia,serif!important;letter-spacing:.148em!important;color:#8e5935!important}
+#reader #chapters #p12 :is(.p12-bcard-tag,.p12-bcard-date){
+ font:inherit!important;color:inherit!important;letter-spacing:inherit!important
+}
+body[data-chapter="12"] #reader #chapters #p12 #p12-title{
+ font-size:clamp(34px,5.4vh,53px)!important;color:#7d2e23!important;line-height:1.36!important;
+ letter-spacing:.148em!important;padding-left:.148em!important;text-shadow:none!important
+}
+#reader #chapters #p12 :is(.p12-bcard-to,.p12-bcard-body,.p12-bcard-body p){
+ background:none!important;color:#432915!important;font:clamp(16px,1.88vh,19px)/1.84 "Kaiti SC","STKaiti","KaiTi","Songti SC","SimSun",serif!important;
+ text-align:justify!important;letter-spacing:.02em!important;text-shadow:none!important
+}
+#reader #chapters #p12 .p12-bcard-body p{margin:0!important;padding:0!important}
+#reader #chapters #p12 .p12-bcard-body p+p{margin-top:.71em!important}
+#reader #p12 .p12-bcard-foot{padding-top:10px!important;border-top:1px solid #aa804d40!important}
+#reader #p12 :is(.p12-sign-wish,.p12-sign-name){color:#702a20!important}
+#reader #p12 .p12-stamp-mini{background:transparent!important;border:1px solid #983825!important;color:#983825!important}
+#reader #p12 .p12-actions{
+ display:flex!important;align-items:center!important;justify-content:center!important;flex-wrap:nowrap!important;gap:26px!important;padding:0!important;margin:0!important
+}
+body #reader #chapters #p12 .p12-actions button{
+ font:15px/1.5 "Kaiti SC","STKaiti","KaiTi",serif!important;letter-spacing:.093em!important;white-space:nowrap;
+ color:#ffe4bf!important;text-shadow:0 1px 6px #130606!important;background:none!important;
+ border:0!important;border-radius:0!important;box-shadow:none!important;padding:3px 0!important
+}
+#reader #p12 .p12-actions button:hover{text-decoration:underline;text-underline-offset:5px}
+@media(max-width:720px){
+ body[data-chapter="12"] #reader#reader:not(.album-view,.memory-view){left:50%!important;width:98vw!important;top:49px!important;bottom:65px!important}
+ body[data-chapter="12"] #reader #p12 .p12-inner{padding:42px 10px 0!important}
+ body[data-chapter="12"] #reader #fold#fold{top:0!important;right:4px!important}
+ #reader #chapters #p12 .p12-bcard-top{letter-spacing:.096em!important;font-size:9px!important}
+ #reader #chapters #p12 :is(.p12-bcard-to,.p12-bcard-body,.p12-bcard-body p){font-size:16px!important;line-height:1.68!important}
+ #reader #chapters #p12 #p12Bcard{padding:24px 23px!important;gap:9px!important}
+}
+@media(max-height:520px){
+ body[data-chapter="12"] #reader#reader:not(.album-view,.memory-view){top:42px!important;bottom:54px!important;left:50%!important}
+ body[data-chapter="12"] #reader #p12 .p12-inner{padding-top:0!important}
+}
+
+
+body[data-set="11"] #orchard button{
+ aspect-ratio:1;min-width:44px;height:auto;max-width:none;max-height:none;
+ filter:none!important;padding:0;background:none!important;transform:none;cursor:pointer
+}
+body[data-set="11"] #orchard button .suspension{display:none}
+body[data-set="11"] #orchard button:focus-visible{outline:1px solid #fcd39e;outline-offset:2px;border-radius:6px}
+body[data-set="11"] #orchard button[data-seen=true]::before{
+ content:'✓';display:block;position:absolute;top:78%;left:76%;font:13px/1.4 Georgia,serif;pointer-events:none;
+ border:1px solid #e7b36c96;color:#ffedbd;background:#3b1d13a6;box-shadow:none}
+body[data-set="11"] #orchard p{
+ top:auto;bottom:max(12%,64px);left:0;font:15px/2 "Kaiti SC",KaiTi,serif;letter-spacing:.21em;
+ color:#fff0d6;text-shadow:0 1px 4px #2d160d,0 1px 14px #180802,0 0 6px #251209}
+body[data-set="11"] #orchard output{font:italic 15px Georgia,serif;color:#ffdfb4;letter-spacing:.09em}
+body[data-set="11"]:has(#p11Modal[open]) #orchard{visibility:hidden}
+body[data-set="11"]:has(#orchard[data-print=ready]) #reader #p11 #p11Modal[open]{
+ width:min(83vw,78dvh);height:84dvh;max-height:none;max-width:none;overflow:visible;
+ border:none!important;background:none!important;box-shadow:none!important;outline:none;
+ margin:auto;padding:0;display:block;transform:none!important;animation:none!important
+}
+body[data-set="11"]:has(#orchard[data-print=ready]) #reader #p11 #p11Modal[open]::backdrop{
+ background:none!important;backdrop-filter:none!important
+}
+body[data-set="11"]:has(#orchard[data-print=ready]) #p11Modal #p11ModalCard{
+ position:absolute;inset:0;animation:none;max-height:none;width:100%;height:100%;overflow:visible}
+body[data-set="11"]:has(#orchard[data-print=ready]) #p11Modal :is(#p11PhotoStage,#p11MsgStage,#p11ModalBadge){
+ display:block;position:absolute;inset:0;opacity:0;pointer-events:none}
+body[data-set="11"]:has(#orchard[data-print=ready]) #reader #p11Modal #p11ModalX{
+ color:#ffe4c1;top:-3dvh;right:-3vw;background:transparent;border:none;box-shadow:none;
+ font:200 35px/1 Georgia,serif;text-shadow:0 0 8px #201406;outline-offset:2px}
+body[data-set="11"]:has(#orchard[data-print=ready]) #reader #p11Modal #p11NextGift{
+ position:absolute;left:50%;bottom:0;translate:-50% 0;min-width:max-content;pointer-events:auto;
+ font:18px/2 "Kaiti SC",KaiTi,serif;letter-spacing:.16em;color:#fff2d8!important;border-color:#f3caa879!important;
+ text-shadow:0 1px 4px #170806,0 0 8px #180501;padding:2px 4px;margin:0}
+@media(max-height:480px){
+ body[data-set="11"] #orchard p{bottom:6%;font-size:13px}
+ body[data-set="11"]:has(#orchard[data-print=ready]) #reader #p11Modal #p11NextGift{bottom:-4dvh;font-size:15px}
+}
+
+body[data-set="11"] #orchard[inert] button{visibility:hidden}
+body[data-set="11"]:has(#p11Modal[open]) :is(#route,#tools){opacity:0;pointer-events:none}
+body[data-set="11"] #orchard p output{display:inline-block;position:static}
+body[data-set="11"] #orchard button[data-seen=true]::before{left:71%;top:73%;height:1.43em;width:1.43em}
+
+body[data-set="11"] #orchard p{display:flex;gap:1.2ch;align-items:center;justify-content:center;line-height:1.2}
+body[data-set="11"] #orchard p output{width:auto!important;min-width:0;max-width:none;margin:0;padding:0}
+@media(max-height:480px){body[data-set="11"] #orchard p{bottom:14%}}

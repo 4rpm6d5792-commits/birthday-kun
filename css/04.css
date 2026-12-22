@@ -1,0 +1,255 @@
+
+
+#p10 {
+  background: radial-gradient(ellipse at 50% 45%, #2b1022 0%, #170812 58%, #0e040b 100%);
+  overflow: hidden;
+}
+#p10 .gold-cake {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(ellipse at 50% 45%, #2b1022 0%, #170812 58%, #0e040b 100%);
+}
+#gold-cake-stage {
+  --g1: #fff0f5; --g2: #f3b2cb; --g3: #e68eb0;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  touch-action: manipulation;
+}
+#gold-cake-stage canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  cursor: pointer;
+}
+#gold-cake-text {
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  top: calc(22px + env(safe-area-inset-top, 0px));
+  transform: none;
+  pointer-events: none;
+  color: var(--g1);
+  opacity: 1;
+  text-align: center;
+  z-index: 3;
+}
+@media (min-width: 720px) {
+  #gold-cake-text {
+    left: calc(50% + 26px);
+    right: auto;
+    top: 49%;
+    transform: translateY(-50%);
+    text-align: left;
+    max-width: 340px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #p10.active #gold-cake-text {
+    animation: gold-cake-text-in 0.75s cubic-bezier(.22, 1, .36, 1) both;
+  }
+  @media (min-width: 720px) {
+    #p10.active #gold-cake-text {
+      animation: gold-cake-text-in-desktop 0.75s cubic-bezier(.22, 1, .36, 1) both;
+    }
+  }
+}
+@keyframes gold-cake-text-in {
+  from { transform: translateY(12px); }
+  to { transform: translateY(0); }
+}
+@keyframes gold-cake-text-in-desktop {
+  from { transform: translateY(calc(-50% + 14px)); }
+  to { transform: translateY(-50%); }
+}
+#gold-cake-stage .g {
+  background: linear-gradient(180deg, var(--g1) 10%, var(--g2) 55%, var(--g3) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 8px rgba(232,155,184,.52));
+}
+#gold-cake-stage .hp {
+  font-family: "Snell Roundhand","Apple Chancery","Segoe Script","Brush Script MT","Lucida Handwriting","Cormorant Garamond",cursive;
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(34px, 10cqw, 52px);
+  line-height: 1.02;
+  white-space: nowrap;
+}
+#gold-cake-stage .bd {
+  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-weight: 600;
+  font-size: clamp(10.5px, 2.8cqw, 15px);
+  line-height: 1.1;
+  letter-spacing: clamp(0.24em, 0.8cqw, 0.34em);
+  margin: 2px 0 0;
+  white-space: nowrap;
+}
+#gold-cake-stage .to {
+  font-family: "Zhi Mang Xing", "Ma Shan Zheng", "Noto Serif SC", "Songti SC", serif;
+  font-weight: 400;
+  font-size: clamp(1.32rem, 5.6cqw, 1.88rem);
+  font-size-adjust: from-font;
+  line-height: 1.32;
+  padding: 0.04em 0.08em;
+  margin: 5px 0 0;
+  white-space: nowrap;
+}
+@supports not (font-size-adjust: from-font) {
+  #gold-cake-stage .to {
+    font-size: clamp(1.36rem, 5.7cqw, 1.92rem);
+    line-height: 1.35;
+  }
+}
+#gold-cake-stage .to i {
+  font-family: "Snell Roundhand","Apple Chancery","Segoe Script","Cormorant Garamond",cursive;
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(0.92rem, 3.8cqw, 1.35rem);
+  margin-right: .32em;
+}
+#gold-cake-stage .sm {
+  font-family: "Zhi Mang Xing", "Noto Serif SC", "Songti SC", serif;
+  font-weight: 400;
+  font-size: clamp(0.9rem, 3.55cqw, 1.08rem);
+  line-height: 1.65;
+  padding: 0;
+  margin: 8px auto 0;
+  max-width: 19em;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  column-gap: 0.42em;
+  row-gap: 0.12em;
+  color: #ffd6e0;
+  text-shadow: 0 0 8px rgba(232,155,184,.55);
+  letter-spacing: 0.03em;
+}
+#gold-cake-stage .sm b { font-weight: 400; display: inline-block; white-space: nowrap; }
+@media (min-width: 720px) {
+  #gold-cake-stage .hp { font-size: clamp(46px, 6.2cqw, 68px); line-height: 1.05; }
+  #gold-cake-stage .bd { font-size: clamp(13px, 1.8cqw, 18px); margin: 4px 0 0 2px; }
+  #gold-cake-stage .to { font-size: clamp(1.75rem, 3.2cqw, 2.35rem); margin: 10px 0 0 2px; padding: 0.06em 0.1em 0.06em 0; }
+  #gold-cake-stage .to i { font-size: clamp(1.1rem, 2cqw, 1.5rem); }
+  #gold-cake-stage .sm {
+    display: block;
+    max-width: none;
+    margin: 14px 0 0 2px;
+    padding-right: 0.15em;
+    font-size: clamp(1.05rem, 1.7cqw, 1.28rem);
+    line-height: 1.88;
+    letter-spacing: 0.04em;
+  }
+  #gold-cake-stage .sm b { display: block; }
+}
+#gold-cake-stage .gold-cake-hint {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: calc(80px + env(safe-area-inset-bottom, 0px));
+  z-index: 3;
+  margin: 0;
+  text-align: center;
+  font-size: 13px;
+  letter-spacing: .14em;
+  color: #ffd6e0;
+  text-shadow: 0 0 12px rgba(232,155,184,.6);
+  pointer-events: none;
+}
+@media (min-height: 780px) and (max-width: 719px) {
+  #gold-cake-text {
+    top: calc(46px + env(safe-area-inset-top, 0px));
+  }
+}
+@media (max-height: 680px) and (max-width: 719px) {
+  #gold-cake-text { top: calc(14px + env(safe-area-inset-top, 0px)); }
+  #gold-cake-stage .hp { font-size: clamp(30px, 8.8cqw, 40px); }
+  #gold-cake-stage .to { margin-top: 2px; }
+  #gold-cake-stage .sm { line-height: 1.52; margin-top: 4px; font-size: clamp(0.84rem, 3.3cqw, 0.96rem); }
+  #gold-cake-stage .gold-cake-hint { bottom: calc(70px + env(safe-area-inset-bottom, 0px)); font-size: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #p10.active #gold-cake-text { animation: none; }
+}
+
+
+@media (max-width: 719px) {
+  #p10.ch-p10 .ch-art-veil {
+    background: radial-gradient(ellipse 72% 62% at 50% 54%, rgba(20, 6, 15, 0.14) 0%, rgba(16, 4, 12, 0.36) 68%, rgba(10, 2, 8, 0.54) 100%);
+  }
+  #p10.ch-p10 .ch-cine-shimmer {
+    background:
+      radial-gradient(circle at 50% 54%, rgba(245, 204, 143, 0.18) 0%, transparent 46%),
+      radial-gradient(circle at 50% 20%, rgba(243, 178, 203, 0.14) 0%, transparent 40%);
+  }
+}
+
+
+#gold-cake-stage .gold-cake-3d-wrap {
+  position: absolute;
+  left: 50%;
+  top: 52%;
+  width: clamp(208px, min(74cqw, calc((100cqh - 355px) * 5 / 6)), 306px);
+  width: clamp(208px, min(74cqw, calc((100cqh - 355px) * 5 / 6)), 306px);
+  aspect-ratio: 5 / 6;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  pointer-events: none;
+  mix-blend-mode: lighten;
+}
+#gold-cake-stage .gold-cake-3d-media {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  -webkit-mask-image:
+    linear-gradient(to right, transparent 0%, #000 7%, #000 93%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, #000 9%, #000 89%, transparent 100%),
+    radial-gradient(ellipse 62% 60% at 50% 50%, #000 72%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to right, transparent 0%, #000 7%, #000 93%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, #000 9%, #000 89%, transparent 100%),
+    radial-gradient(ellipse 62% 60% at 50% 50%, #000 72%, transparent 100%);
+  mask-composite: intersect;
+}
+#gold-cake-stage .gold-cake-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  opacity: 0;
+  transition: opacity 260ms ease-out;
+}
+#gold-cake-stage .gold-cake-video.is-active {
+  opacity: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  #gold-cake-stage .gold-cake-video {
+    transition-duration: 120ms;
+  }
+}
+#p10.ch-p10 #gold-cake-canvas {
+  z-index: 2;
+}
+@media (min-width: 720px) {
+  #gold-cake-stage .gold-cake-3d-wrap {
+    left: calc(50% - 172px);
+    top: 50%;
+    width: min(336px, 41cqw);
+  }
+}
+@media (max-height: 700px) and (max-width: 719px) {
+  #gold-cake-stage .gold-cake-3d-wrap {
+    top: 52%;
+    width: clamp(192px, min(70cqw, calc((100cqh - 335px) * 5 / 6)), 274px);
+    width: clamp(192px, min(70cqw, calc((100cqh - 335px) * 5 / 6)), 274px);
+  }
+}
