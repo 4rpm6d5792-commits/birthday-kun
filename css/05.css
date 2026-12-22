@@ -1,0 +1,16 @@
+
+
+
+@media (prefers-reduced-motion: no-preference) {
+  #p04.active #p04-main,
+  #p08.active .p08-inner,
+  #p09.active .p09-ui { animation: ch-soft-enter .45s ease-out both; }
+  @keyframes ch-soft-enter { from { transform: translateY(10px); } to { transform: translateY(0); } }
+  
+  #p08.active .blessing-card { animation: ch-card-float 5s ease-in-out infinite; animation-delay: calc(var(--bc, 0) * .45s); }
+  @keyframes ch-card-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+  
+  #p01.active:not(.p01-3d-ready) .p01-fallback-twenty,
+  #p01.active.no-webgl .p01-fallback-twenty { animation: ch-twenty-glow 4s ease-in-out infinite; }
+  @keyframes ch-twenty-glow { 0%, 100% { filter: drop-shadow(0 16px 28px rgba(217, 119, 87, 0.3)); } 50% { filter: drop-shadow(0 18px 38px rgba(214, 51, 108, 0.45)); } }
+}

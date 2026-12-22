@@ -1,0 +1,1 @@
+window.THREE_0149 = (typeof window.THREE !== 'undefined') ? window.THREE : undefined;

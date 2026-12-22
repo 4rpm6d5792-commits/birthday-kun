@@ -1,0 +1,28 @@
+
+
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #fff0f5; }
+
+::selection { background: #ffc2d4; color: #3d1226; }
+html { scrollbar-color: #e58aa8 #fff5f7; }
+
+:where(button, a, [role="button"], [tabindex="0"]):focus-visible {
+  outline: 2.5px solid #9c1f4c;
+  outline-offset: 3px;
+}
+#p10 :where(button, a, [role="button"], [tabindex="0"]):focus-visible,
+#p10.active ~ #flipNav :where(button):focus-visible,
+#p10.active ~ #bgmBtn:focus-visible {
+  outline-color: #f5cc8f;
+}
+.int-chapter { position: relative; min-height: 100vh; min-height: 100svh; }
+
+.int-chapter:not(.active) #fx,
+.int-chapter:not(.active) .blob,
+.int-chapter:not(.active) #bg-canvas { display: none !important; }
+
+body.modal-open #flipNav,
+body.modal-open #bgmBtn {
+  opacity: 0 !important;
+  pointer-events: none !important;
+}

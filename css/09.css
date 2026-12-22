@@ -1,0 +1,23 @@
+
+
+#p10.active ~ #flipNav{
+  background: linear-gradient(180deg, rgba(20,8,17,0), rgba(20,8,17,0.92) 60%);
+}
+#p10.active ~ #flipNav .flip-btn{
+  background: rgba(46,20,35,0.8); border-color: rgba(255,226,236,0.25); color: #fff4f8;
+}
+#p10.active ~ #flipNav .flip-dots button{
+  border-color: rgba(255,244,248,0.4);
+}
+#p10.active ~ #flipNav .flip-dots button[aria-current="true"]{
+  background: #f2aac4; border-color: #f2aac4;
+}
+#p10.active ~ #flipNav .flip-count{
+  color: #d9b6c5;
+}
+#p10.active ~ #bgmBtn{
+  background: rgba(46,20,35,0.85); border-color: #f2aac4; color: #f2aac4; box-shadow: 0 6px 18px rgba(0,0,0,0.5);
+}
+#p10.active ~ #bgmBtn.playing{
+  background: linear-gradient(135deg, #f3b2cb 0%, #f5cc8f 100%); color: #2a101d; border-color: transparent;
+}

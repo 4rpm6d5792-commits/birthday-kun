@@ -1,0 +1,26 @@
+
+
+.ch-p02 .p02-stage { width: min(350px, 100%); margin-bottom: 14px; }
+.ch-p02 .p02-balloon { min-height: 64px; margin-bottom: 12px; }
+.ch-p02 .p02-lights { margin-bottom: 12px; }
+.ch-p02 .p02-hint { margin-bottom: 14px; }
+.ch-p03 .p03-ticket { padding: 16px 16px 14px; margin-bottom: 14px; }
+.ch-p03 .p03-figure { margin-bottom: 16px; }
+.ch-p03 .p03-balloons { margin-bottom: 18px; }
+.ch-p03 .p03-foot { margin-top: 20px; }
+.ch-p03 .p03-body { font-size: 16px; line-height: 1.65; }
+.ch-p04 #viewer { max-width: 320px; margin-left: auto; margin-right: auto; }
+.ch-p05 .p05-photo { max-width: 310px; margin-left: auto; margin-right: auto; }
+.ch-p05 .p05-likes { gap: 10px; }
+.ch-p05 .p05-like { padding: 12px 14px; }
+.ch-p07 #p07-photoCard { max-width: 320px; margin-left: auto; margin-right: auto; }
+.ch-p07 .node { margin-bottom: 24px; }
+@media (max-height: 700px) {
+  .ch-p02 .p02-stage { width: min(318px, 100%); }
+  .ch-p02 .p02-title { font-size: clamp(32px, 8cqw, 52px); }
+  .ch-p03 .p03-figure { max-width: 280px; margin-left: auto; margin-right: auto; }
+  .ch-p04 #viewer { max-width: 270px; }
+  .ch-p05 .p05-photo { max-width: 270px; }
+  .ch-p07 #p07-photoCard { max-width: 270px; }
+  .ch-p07 .node { margin-bottom: 18px; }
+}
